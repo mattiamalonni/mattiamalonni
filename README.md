@@ -196,24 +196,24 @@ Nobody gets home earlier than this. On Monday someone rested reads the ticket an
 
 ## Meanwhile, outside the incident
 
-I'm **Mattia Malonni**, engineering manager and tech lead at Spindox, between Lugano and Milan. I've been in software for twenty years, and I spent the first fourteen hands-on. It still shapes how I lead: I can agree on scope with a client, then sit down with the developers and work out how to build it.
+I'm **Mattia Malonni**, engineering manager and tech lead at an IT consultancy, between Lugano and Milan. I've been in software for twenty years, and I spent the first fourteen hands-on. It still shapes how I lead: I can agree on scope with a client, then sit down with the developers and work out how to build it.
 
 <img src="./scenes/career.svg" width="100%" alt="A cutaway of an office building with one career stage per floor, from the server basement in 2006 to an AI workshop today. The next floor up is still under construction.">
 
 **These days**
 
 - I look after a team of 15 developers, from hiring and onboarding to one-to-ones and growth.
-- I run several project teams at once, 5 to 20 people each, for clients such as IVECO, ITT and Viseca, and before them Mooney and SIAE.
+- I run several project teams at once, 5 to 20 people each, for clients in banking, payments, automotive, manufacturing and the public sector.
 - I design React, Next.js and Node.js applications on AWS, and I still write code when it helps.
-- I'm Spindox's AI engager. I wrote our guidelines for using AI tools on projects, and I run hands-on workshops for developers.
+- I'm also the company's AI engager. I wrote our guidelines for using AI tools on projects, and I run hands-on workshops for developers.
 
 <details>
 <summary><b>Take the lift down</b></summary>
 <dl><dd>
 
-**2018, third floor.** Full-stack applications in React and Node.js. One was for Valentino's boutiques, where you could try clothes on in augmented reality.
+**2018, third floor.** Full-stack applications in React and Node.js. One was for a luxury fashion brand's boutiques, where you could try clothes on in augmented reality.
 
-**2012, second floor.** Integrations for the editorial system behind Corriere della Sera and La Gazzetta dello Sport. Then web apps for agency clients, and a lot of slow queries made fast.
+**2012, second floor.** Publishing: integrations for the editorial system behind national newspapers, from print to digital. Then web apps for agency clients, and a lot of slow queries made fast.
 
 **2009, first floor.** Web developer, Ruby on Rails.
 
