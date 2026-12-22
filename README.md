@@ -198,9 +198,9 @@ Nobody gets home earlier than this. On Monday someone rested reads the ticket an
 
 I'm **Mattia Malonni**, engineering manager and tech lead at Spindox, between Lugano and Milan. I've been in software for twenty years, and I spent the first fourteen hands-on. It still shapes how I lead: I can agree on scope with a client, then sit down with the developers and work out how to build it.
 
-<img src="./scenes/career.svg" width="100%" alt="A cutaway of an office building with one career stage per floor, from the server basement in 2006 to an AI workshop on the top floor today. A lift goes up and down.">
+<img src="./scenes/career.svg" width="100%" alt="A cutaway of an office building with one career stage per floor, from the server basement in 2006 to an AI workshop today. The next floor up is still under construction.">
 
-**On the top floors, today**
+**These days**
 
 - I look after a team of 15 developers, from hiring and onboarding to one-to-ones and growth.
 - I run several project teams at once, 5 to 20 people each, for clients such as IVECO, ITT and Viseca, and before them Mooney and SIAE.
